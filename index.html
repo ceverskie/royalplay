@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>Royal Play</title>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="config.js"></script>
+<script>window.RP_DEFAULT={firebase:"https://royalplay-acaf6-default-rtdb.firebaseio.com",botApp:"CardRoyalbot/Play"};</script>
+<script src="config.js?v=3"></script>
 <style>:root{--ch:#121212;--ch2:#1b1b1b;--gold:#C9A24D;--gold2:#F2D98B;--white:#F3EFE6;--gray:#8B8882;--red:#C0392B}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0;padding:0}
@@ -1112,7 +1113,7 @@ $("stayBtn").addEventListener("click", function(){ $("leave").classList.add("hid
 $("exitBtn").addEventListener("click", function(){ if (G.mode === "online") leaveRoom(); G.gid++; ["leave", "cover", "colorPick", "win"].forEach(function(x){ $(x).classList.add("hidden"); }); show("home"); });
 
 /* ================= ONLAYN ================= */
-var CFG = window.RP_CONFIG || {};
+var CFG = (function(){ var c = window.RP_CONFIG || {}, d = window.RP_DEFAULT || {}, o = {}, k; for (k in d) o[k] = c[k] || d[k]; for (k in c) if (!o[k]) o[k] = c[k]; return o; })();
 var FB = (CFG.firebase || "").replace(/\/+$/, "");
 var NET = {code: null, host: false, es: null, poll: null, hb: null, room: null, busy: false, again: false, done: {}, v: 0, sending: false, dirty: false, goneCnt: 0, uid: "", deb: null};
 G.live = false; G.photos = []; G.seats = {}; G.gn = 0; G.me = 0; G.host = false;
@@ -1602,7 +1603,7 @@ $("admin").addEventListener("click", function(e){
     twice(t, function(){ fb("POST", "/global", {k: "coins", amt: am}).then(function(){ toast("Hammaga yuborildi: " + am); }).catch(function(){ toast("Xato"); }); });
   } else if (a === "notice") {
     var tx = ($("adText").value || "").trim(); if (!tx) { toast("Matn yozing"); return; }
-    fb("PUT", "/cfg/notice", {id: String(Date.now()), x: tx}).then(function(){ toast("E'lon yuborildi"); }).catch(function(){ toast("Xato"); });
+    var nid = String(Date.now()); fb("PUT", "/cfg/notice", {id: nid, x: tx}).then(function(){ S.nseen = nid; save(); toast("E'lon yuborildi"); }).catch(function(){ toast("Xato"); });
   } else if (a === "noticeoff") {
     fb("DELETE", "/cfg/notice").then(function(){ toast("E'lon o'chirildi"); }).catch(function(){ toast("Xato"); });
   } else if (a === "maint") {
