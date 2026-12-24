@@ -1795,9 +1795,9 @@ function rq(o, cb){
       setTimeout(function(){
         fb("GET", "/resp/t" + userId).then(function(x){
           if (x && x.rid === rid) { if (cb) cb(x); return; }
-          if (++n < 15) poll(); else if (cb) cb({ok: false, e: "timeout"});
-        }).catch(function(){ if (++n < 15) poll(); else if (cb) cb({ok: false, e: "net"}); });
-      }, n === 0 ? 900 : 1200);
+          if (++n < 30) poll(); else if (cb) cb({ok: false, e: "timeout"});
+        }).catch(function(){ if (++n < 30) poll(); else if (cb) cb({ok: false, e: "net"}); });
+      }, n === 0 ? 500 : 600);
     })();
   }).catch(function(){ if (cb) cb({ok: false, e: "net"}); });
 }
