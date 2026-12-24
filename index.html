@@ -328,7 +328,46 @@ button.gold{background:linear-gradient(#F2D98B,#C9A24D 55%,#a58032);color:#17171
   #hand{height:132px}
 }
 
-.prof{padding-top:22px}
+.prof{padding-top:46px}
+
+/* ---- iqtisod, do'kon ---- */
+.cchip{gap:10px;background:linear-gradient(160deg,#241e10,#141414)}
+.cchip b{display:block;font-size:20px;line-height:1;background:linear-gradient(180deg,#FFF3C4,#C9A24D);-webkit-background-clip:text;background-clip:text;color:transparent}
+.cchip small{display:block;font-size:11px;color:var(--gray);margin-top:2px;letter-spacing:.4px}
+.cchip.tg{cursor:pointer}.cchip.tg:active{transform:scale(.97)}
+.crn{font-style:normal;color:var(--gold);font-size:22px;text-shadow:0 0 8px #C9A24D99}
+.cchip.mini2{flex:none;padding:6px 10px;font-size:14px;border-radius:14px}
+.gt{background:linear-gradient(180deg,#FFF3C4,#C9A24D);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pname{font-size:21px;font-weight:800;margin-top:12px;letter-spacing:.5px;background:linear-gradient(180deg,#FFF3C4,#C9A24D);-webkit-background-clip:text;background-clip:text;color:transparent}
+.scr h3{letter-spacing:.6px;color:var(--gold2)}
+.prevbar{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border:1px solid var(--gold);border-radius:14px;background:#221c0e}
+.prevbar b{display:block;font-size:14px}.prevbar small{color:var(--gray);font-size:12px}
+button.mini{padding:7px 11px;font-size:12px;border-radius:10px;min-height:0;width:auto}
+.mslist{display:flex;flex-direction:column;gap:6px}
+.ms{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 12px;border:1px solid #ffffff1c;border-radius:14px;background:#171717}
+.ms small{display:block;color:var(--gray);font-size:11px;margin-top:2px}
+.ms.can{border-color:var(--gold);box-shadow:0 0 12px #C9A24D44}.ms.done{opacity:.55}
+.ms .tick{color:#7be0a8;font-size:20px}.ms .lk{opacity:.6}
+.packs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.pack{border:1px solid #C9A24D88;border-radius:16px;padding:12px 4px;text-align:center;background:radial-gradient(circle at 50% 0,#2e2716,#141414 75%);cursor:pointer;box-shadow:inset 0 0 18px #C9A24D18}
+.pack:active{transform:scale(.97)}.pack .coin{display:block;margin:0 auto 6px;width:26px;height:26px}
+.pack b{display:block;font-size:20px;color:var(--gold2)}.pack small{color:var(--gray);font-size:11px}
+.pack em{display:block;margin-top:6px;font-style:normal;font-weight:800;font-size:13px;color:#fff;background:#C9A24D33;border-radius:99px;padding:3px 0}
+.chatbuy{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border:1px solid #ffffff1c;border-radius:14px;background:#171717}
+.chatbuy small{display:block;color:var(--gray);font-size:11px;margin-top:2px}
+.sfgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding-top:14px}
+.sf{border:1px solid #ffffff1c;border-radius:14px;padding:16px 2px 8px;text-align:center;background:#161616;cursor:pointer;font-size:11px}
+.sf.t1{border-color:#3a6a5a}.sf.t2{border-color:#8a6a22}.sf.t3{border-color:#C9A24D;background:radial-gradient(circle at 50% 0,#2e2716,#141414 75%)}
+.sf .av{margin:8px auto 10px}.sf b{display:block;font-size:12px}
+.sf em{display:flex;justify-content:center;align-items:center;gap:4px;font-style:normal;color:var(--gold2);font-weight:700;margin-top:3px}
+.sf.own em{color:#7be0a8}.coin.s{width:12px;height:12px;display:inline-block}
+.frames .fr.prv{border-color:var(--gold2);box-shadow:0 0 10px #C9A24D66}
+.frames{grid-template-columns:repeat(4,1fr);padding-top:12px}
+.toplist{display:flex;flex-direction:column;gap:6px}
+.trow{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid #ffffff1c;border-radius:14px;background:#171717}
+.trow.me{border-color:var(--gold);background:#221c0e}.trow .nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.trow b{color:var(--gold2)}.rk{font-style:normal;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;background:#2a2a2a}
+.rk.r1{background:linear-gradient(135deg,#F8E6A8,#C9A24D);color:#241a05}.rk.r2{background:linear-gradient(135deg,#f2f2f2,#9aa0a6);color:#222}.rk.r3{background:linear-gradient(135deg,#f0b27a,#a05a2c);color:#241205}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
 <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8E6A8"/><stop offset=".55" stop-color="#C9A24D"/><stop offset="1" stop-color="#8A6A22"/></linearGradient>
@@ -363,6 +402,7 @@ button.gold{background:linear-gradient(#F2D98B,#C9A24D 55%,#a58032);color:#17171
   </section>
   <section id="profile" class="scr"></section>
   <section id="rating" class="scr"></section>
+  <section id="shop" class="scr"></section>
   <section id="online" class="scr"></section>
   <section id="room" class="scr"></section>
   <section id="admin" class="scr"></section>
@@ -745,21 +785,25 @@ var cfg = {game: "durak", mode: "bot", n: 3};
 var G = {game: null, mode: "bot", n: 2, st: null, viewer: 0, covered: false, gid: 0, names: [], humans: [], note: "", done: false};
 
 /* ---------- ekranlar ---------- */
-var SCR = ["splash", "home", "setup", "table", "profile", "rating", "online", "room", "admin"];
+var SCR = ["splash", "home", "setup", "table", "profile", "rating", "shop", "online", "room", "admin"];
+var WLT = 0;
 function show(id){
   SCR.forEach(function(s){ $(s).classList.toggle("on", s === id); });
+  if (id !== "profile") PREV = "";
+  if (id === "rating") TOP = null;
+  if ((id === "home" || id === "profile" || id === "shop" || id === "rating") && Date.now() - WLT > 4000) { WLT = Date.now(); wLoad(); }
   if (id === "home") renderHome();
   if (id === "profile") renderProfile();
   if (id === "rating") renderRating();
+  if (id === "shop") renderShop();
   if (id === "setup") renderSetup();
   if (id === "online") renderOnline();
   if (id === "admin") renderAdmin();
   window.scrollTo(0, 0);
 }
 function level(){ return 1 + Math.floor(S.xp / 500); }
-function rating(){ return Math.max(0, S.wins * 25 - S.losses * 5); }
-function frameCls(){ return S.frame === "std" || !frameOk(S.frame) ? "" : " fr-" + S.frame; }
-function frOf(id){ return id && id !== "std" && FRS.indexOf(id) >= 0 ? " fr-" + id : ""; }
+function frameCls(){ var id = PREV && !frameOk(PREV) ? PREV : S.frame; return id === "std" || !(frameOk(id) || id === PREV) ? "" : frOf(id); }
+function frOf(id){ if (!id || id === "std") return ""; if (fnum(id)) return " fr-" + id + " ft" + ftier(id); return FRS.indexOf(id) >= 0 ? " fr-" + id : ""; }
 var FRS = ["champ", "prem", "vip"];
 var FR = [
   {id: "std", n: "Standart", hint: ""},
@@ -767,14 +811,14 @@ var FR = [
   {id: "prem", n: "Premium", hint: "Obuna"},
   {id: "vip", n: "VIP", hint: "Obuna"}
 ];
-function frameOk(id){ return id === "std" || (id === "champ" && S.wins >= 5) || !!(S.own && S.own[id]); }
+function frameOk(id){ return id === "std" || (id === "champ" && (S.wins >= 5 || W.w >= 5)) || !!(S.own && S.own[id]) || ownFrame(id); }
 function myAv(size){
   var st = userPhoto ? ' style="background-image:url(' + userPhoto + ')"' : "";
   return '<span class="av ' + (size || "") + frameCls() + '"' + st + '>' + (userPhoto ? "" : userName.charAt(0).toUpperCase()) + '</span>';
 }
 function ic(k, cls){ return IMG.ic && IMG.ic[k] ? '<img class="' + (cls || "") + '" src="' + IMG.ic[k] + '" alt="">' : ""; }
 function navHTML(act){
-  var it = [["home", "♛", "Bosh", "crown"], ["profile", "☺", "Profil", "pfr"], ["rating", "★", "Reyting", "rating"], ["soon", "✦", "Do'kon", "shop"]];
+  var it = [["home", "♛", "Bosh", "crown"], ["profile", "☺", "Profil", "pfr"], ["rating", "★", "Reyting", "rating"], ["shop", "✦", "Do'kon", "shop"]];
   return '<div class="nav">' + it.map(function(x){ return '<div data-s="' + x[0] + '" class="' + (x[0] === act ? "on" : "") + '"><i>' + (ic(x[3]) || x[1]) + '</i>' + x[2] + '</div>'; }).join("") + '</div>';
 }
 function renderHome(){
@@ -782,7 +826,7 @@ function renderHome(){
   $("home").innerHTML =
     (IMG.icon ? '<div class="brandrow"><img class="ico sm" src="' + IMG.icon + '" alt=""><span>ROYAL PLAY</span></div>' : "") +
     '<div class="hd">' + myAv("lg") + '<div><div class="nm">' + userName + '</div><div class="id">ID: ' + (userId || "—") + '</div></div><button class="ghost sndb" data-act="snd">' + sndIcon() + '</button><button class="ghost gear" data-s="profile">' + (ic("gear") || "⚙") + '</button></div>' +
-    '<div class="chips"><div class="cchip"><span class="coin"></span>' + fmt(S.coins) + '</div><div class="cchip">♛ Lv.' + lv + '</div></div>' +
+    '<div class="chips"><div class="cchip pts"><i class="crn">♛</i><div><b>' + fmt(P()) + '</b><small>ochko</small></div></div><div class="cchip tg" data-s="shop"><span class="coin"></span><div><b>' + fmt(W.c) + '</b><small>tanga · +</small></div></div></div>' +
     (isAdmin() ? '<div class="adbtn" data-act="admin"><span style="font-size:22px">🛡</span>Admin paneli<span style="margin-left:auto;color:#d9453b">›</span></div>' : "") +
     '<div class="tiles">' +
     '<div class="tile" data-g="durak"><div class="ic">' + (ic("emb") || "♠") + '</div><b>Durak</b><small>Bot yoki do\'st (onlayn)</small></div>' +
@@ -792,17 +836,11 @@ function renderHome(){
     '<div class="tile wide" data-s="rating"><div class="ic">' + (ic("rating") || "♛") + '</div><b>Reyting</b><small>Statistika</small></div>' +
     '</div>' + navHTML("home");
 }
-function today(){ return new Date().toISOString().slice(0, 10); }
-function claimBonus(){
-  if (S.bonusDay === today()) { toast("Bugungi bonus olingan. Ertaga qaytib keling"); return; }
-  S.bonusDay = today(); S.coins += 500; save(); sfx("coin"); $("bonus").classList.remove("hidden"); renderHome();
-}
-$("bonusOk").addEventListener("click", function(){ $("bonus").classList.add("hidden"); });
 function shellClick(e){
   var t = e.target.closest("[data-g],[data-s],[data-soon],[data-act]"); if (!t) return;
   if (t.getAttribute("data-act") !== "snd") sfx("tick");
   if (t.hasAttribute("data-g")) { cfg.game = t.getAttribute("data-g"); show("setup"); }
-  else if (t.hasAttribute("data-s")) { var s = t.getAttribute("data-s"); if (s === "soon") toast("Do'kon tez kunda ochiladi"); else show(s); }
+  else if (t.hasAttribute("data-s")) { var s = t.getAttribute("data-s"); show(s); }
   else if (t.hasAttribute("data-soon")) toast(t.getAttribute("data-soon") + " tez kunda ochiladi");
   else if (t.getAttribute("data-act") === "admin") show("admin");
   else if (t.getAttribute("data-act") === "snd") { toggleSound(); renderHome(); }
@@ -832,34 +870,24 @@ $("setup").addEventListener("click", function(e){
 });
 
 function renderProfile(){
-  var xp = S.xp % 500;
-  var frames = FR.map(function(f){
-    var ok = frameOk(f.id);
-    var st = userPhoto ? ' style="background-image:url(' + userPhoto + ')"' : "";
-    return '<div class="fr' + (S.frame === f.id ? " sel" : "") + (ok ? "" : " lock") + '" data-fr="' + f.id + '"><span class="av lg' + (f.id === "std" ? "" : " fr-" + f.id) + '"' + st + '>' + (userPhoto ? "" : userName.charAt(0).toUpperCase()) + '</span><br>' + f.n + '<br>' + (ok ? "" : f.hint) + '</div>';
-  }).join("");
+  var nx = P();
   $("profile").innerHTML =
     '<div class="tb"><button class="ghost" data-s="home">←</button><div class="tt">Profil</div><span style="width:44px"></span></div>' +
-    '<div class="prof">' + myAv("xl") + '<div style="font-size:20px;font-weight:700;margin-top:10px">' + userName + ' <span style="color:var(--gold)">♛</span></div><div class="id" style="color:var(--gray);font-size:12px">ID: ' + (userId || "—") + '</div></div>' +
-    '<div><div style="display:flex;justify-content:space-between;font-size:13px"><b>Lv.' + level() + '</b><span style="color:var(--gray)">' + xp + ' / 500</span></div><div class="bar"><i style="width:' + (xp / 5) + '%"></i></div></div>' +
-    '<div class="stats"><div class="stat"><span>G\'alaba</span><b>' + S.wins + '</b></div><div class="stat"><span>Mag\'lubiyat</span><b>' + S.losses + '</b></div><div class="stat"><span>Reyting</span><b>' + rating() + '</b></div></div>' +
-    '<h3>Profil ramkalari</h3><div class="frames">' + frames + '</div>' +
-    '<p class="rule">Ramkalar faqat bezak. Ular o\'yinga ta\'sir qilmaydi.</p>' + navHTML("profile");
+    '<div class="prof">' + myAv("xl") + '<div class="pname">' + esc(userName) + '</div><div class="id" style="color:var(--gray);font-size:12px">ID: ' + (userId || "—") + '</div></div>' +
+    prevBar() +
+    '<div class="stats"><div class="stat"><span>Ochko</span><b class="gt">' + fmt(nx) + '</b></div><div class="stat"><span>O\'rin</span><b class="gt">' + (W.r ? "#" + W.r : "—") + '</b></div><div class="stat" data-s="shop" style="cursor:pointer"><span>Tanga</span><b class="gt">' + fmt(W.c) + '</b></div></div>' +
+    histHTML() + ladderHTML() +
+    '<h3>Ramkalar</h3><p class="rule" style="margin:0">Qulflangan ramkani bossangiz, kiyib ko\'rasiz.</p><div class="frames">' + frameGrid() + '</div>' + navHTML("profile");
 }
 $("profile").addEventListener("click", function(e){
-  var f = e.target.closest("[data-fr]"); if (!f) return;
-  var id = f.getAttribute("data-fr");
-  if (!frameOk(id)) { toast(id === "champ" ? "5 ta g'alabadan keyin ochiladi" : "Obuna bilan ochiladi (tez kunda)"); return; }
-  S.frame = id; save(); renderProfile();
+  var t = e.target.closest("[data-claim],[data-buy],[data-prv],[data-fr]"); if (!t) return;
+  if (t.hasAttribute("data-claim")) { var p = t.getAttribute("data-claim").split("|"); claim(+p[0], p[1]); return; }
+  if (t.hasAttribute("data-buy")) { buyFrame(t.getAttribute("data-buy")); return; }
+  if (t.hasAttribute("data-prv")) { PREV = ""; renderProfile(); return; }
+  var id = t.getAttribute("data-fr");
+  if (!frameOk(id)) { if (fnum(id)) { PREV = id; renderProfile(); window.scrollTo(0, 0); } else toast(id === "champ" ? "5 ta g'alabadan keyin ochiladi" : "Bu ramka sovg'a orqali beriladi"); return; }
+  PREV = ""; S.frame = id; save(); renderProfile();
 });
-function renderRating(){
-  var rows = ["durak", "uno", "och"].map(function(g){ return '<div>' + GN[g] + '<span>' + S.g[g][0] + ' g\'alaba · ' + S.g[g][1] + ' mag\'lubiyat</span></div>'; }).join("");
-  $("rating").innerHTML =
-    '<div class="tb"><button class="ghost" data-s="home">←</button><div class="tt">Reyting</div><span style="width:44px"></span></div>' +
-    '<div class="stats"><div class="stat"><span>Reyting</span><b>' + rating() + '</b></div><div class="stat"><span>Daraja</span><b>' + level() + '</b></div><div class="stat"><span>Tangalar</span><b>' + fmt(S.coins) + '</b></div></div>' +
-    '<h3>O\'yinlar bo\'yicha</h3><div class="list">' + rows + '</div>' +
-    '<p class="rule">Umumiy reyting jadvali onlayn rejim ishga tushgach ochiladi. Har o\'yin uchun tanga: 2 kishilik — 25 / 10; 3 kishilik — 35 / 20 / 15; 4 kishilik — 50 / 35 / 20 / 5.</p>' + navHTML("rating");
-}
 
 /* ---------- o'yin yordamchilari ---------- */
 function later(fn, ms){ var g = G.gid; setTimeout(function(){ if (g === G.gid) fn(); }, ms); }
@@ -1271,13 +1299,18 @@ function finishGame(){
     place = Math.max(0, Math.min(G.n - 1, myPlace(st, me)));
     var add = (REW[G.n] || REW[2])[place] || 5;
     res = place === 0 ? "win" : place === G.n - 1 ? "loss" : "mid";
-    S.coins += add; S.xp += res === "win" ? 50 : 10;
+    S.xp += res === "win" ? 50 : 10; S.pts = (S.pts || 0) + add;
+    rq({t: "game", gid: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), n: G.n, game: G.game, place: place}, function(r){
+      if (r.ok && r.cg) toast("+" + r.cg + " tanga (har 100 ochko uchun)");
+      if (!r.ok && r.e === "limit") toast("Soatlik ochko limiti tugadi");
+      wLoad();
+    });
     if (res === "win") { S.wins++; S.g[G.game][0]++; } else if (res === "loss") { S.losses++; S.g[G.game][1]++; }
     save();
     if (res === "win") { t = "Победа!"; s = st.fo ? "Raqiblar chiqib ketdi. Siz yutdingiz" : "Siz bu o'yinda yutdingiz"; }
     else if (res === "mid") { t = (place + 1) + "-o'rin"; s = "Yaxshi o'ynadingiz"; }
     else { t = G.game === "durak" ? "Durak!" : "Mag'lubiyat"; s = G.game === "durak" ? "Bu safar siz oxirgi qoldingiz" : "Keyingi safar omadingiz keladi"; }
-    rew = '<span class="coin"></span>+' + add;
+    rew = '<i class="crn">♛</i>+' + add + ' ochko';
     if (G.mode === "online") { var vv = []; for (var q = 0; q < G.n; q++) vv.push(avatar(q, false)); vsHtml = vv.join(G.n === 2 ? "<span>VS</span>" : "<span>·</span>"); }
     else vsHtml = avatar(0, false) + '<span>VS</span>' + (G.n > 2 ? '<span class="av">' + (G.n - 1) + '</span>' : '<span class="av">B</span>');
   }
@@ -1655,7 +1688,8 @@ var CHAT = {free: 8, cost: 10, last: 0, sig: ""};
 $("chatBtn").innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A24D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z" fill="#C9A24D22"/></svg><span class="cbadge" id="cbadge" style="display:none"></span>';
 function unread(){ var n = 0; for (var i = G.chatRead; i < (G.chat || []).length; i++) if (G.chat[i].u !== NET.uid) n++; return n; }
 function chatBadge(){ var n = unread(), b = $("cbadge"); b.style.display = n ? "" : "none"; b.textContent = n; }
-function chatInfo(){ var left = CHAT.free - G.chatSent; $("chatInfo").textContent = left > 0 ? "Bepul: " + left + " ta xabar" : "Har bir xabar: " + CHAT.cost + " tanga"; }
+function chatLeft(){ return Math.max(0, W.cc - (S.cu || 0)); }
+function chatInfo(){ var n = chatLeft(); $("chatInfo").textContent = n > 0 ? "Xabar: " + n + " ta" : "Yozish: 1 tanga = 10 xabar"; }
 function renderChat(){
   var l = $("chatList");
   l.innerHTML = (G.chat || []).map(function(m){ return '<div class="msg' + (m.u === NET.uid ? " me" : "") + '">' + (m.u === NET.uid ? "" : '<small>' + esc(m.n || "") + '</small>') + esc(m.x || "") + '</div>'; }).join("") || '<p class="rule" style="text-align:center">Hali xabar yo\'q</p>';
@@ -1681,10 +1715,12 @@ function sendChat(){
   var inp = $("chatIn"), t = inp.value.trim().slice(0, 60);
   if (!t || !NET.code) return;
   if (Date.now() - CHAT.last < 1200) { toast("Sekinroq yozing"); return; }
-  if (G.chatSent >= CHAT.free) {
-    if (S.coins < CHAT.cost) { toast("Yozish uchun " + CHAT.cost + " tanga kerak"); return; }
-    S.coins -= CHAT.cost; save();
+  if (chatLeft() <= 0) {
+    if (W.c < 1) { toast("Yozish uchun tanga kerak. Do'kondan oling yoki o'ynab yig'ing"); return; }
+    buyChat(function(){ chatInfo(); toast("1 tanga sarflandi. Yuborish tugmasini bosing"); });
+    return;
   }
+  S.cu = (S.cu || 0) + 1; save();
   G.chatSent++; CHAT.last = Date.now(); inp.value = "";
   fb("POST", roomPath("/c"), {u: NET.uid, n: userName, x: t}).catch(function(){ toast("Internet xatosi"); });
   chatInfo(); sfx("tick");
@@ -1693,6 +1729,193 @@ $("chatBtn").addEventListener("click", openChat);
 $("chatX").addEventListener("click", closeChat);
 $("chatSend").addEventListener("click", sendChat);
 $("chatIn").addEventListener("keydown", function(e){ if (e.key === "Enter") sendChat(); });
+
+/* ================= HAMYON, DO'KON, REYTING ================= */
+var FPRICE = [20, 25, 30, 35, 40, 50, 60, 70, 80, 100, 120, 135, 145, 160, 170, 185, 195, 210, 225, 235, 250, 260, 275, 285, 300,
+  350, 390, 430, 470, 505, 545, 585, 625, 665, 705, 745, 780, 820, 860, 900, 1000, 1220, 1445, 1665, 1890, 2110, 2335, 2555, 2780, 3000];
+var FNAME = ["Oddiy halqa", "Kumush nur", "Zumrad", "Yoqut", "Safir", "Binafsha tong", "Mandarin", "Pushti gul", "Moviy muz", "Oltin iz",
+  "Alanga", "Okean", "Ruhoniy", "Tun yulduzi", "Quyosh", "Marjon", "Chaqmoq", "Neon", "Kamalak", "Lava",
+  "Aysberg", "Xanjar", "Zebo", "Qirmiz", "Samo", "Sultan", "Malika", "Shoh", "Bahor", "Cho'l shamoli",
+  "Samarqand", "Registon", "Buxoro", "Xiva", "Temur", "Ulug'bek", "Amir", "Xon", "Sarkarda", "Imperator",
+  "Oltin toj", "Olmos toj", "Yoqut toj", "Zumrad toj", "Safir toj", "Qirollik", "Buyuk shoh", "Yulduzlar shohi", "Abadiyat", "Eng oliy"];
+var MSL = [[500, 10, "F08"], [1000, 20, "F14"], [1500, 30, "F20"], [2000, 45, "F27"], [3000, 70, "F33"], [5000, 120, "F41"]];
+var PACKS = [["c10", 10, 7], ["c50", 50, 35], ["c100", 100, 70], ["c500", 500, 350], ["c1000", 1000, 700]];
+function fnum(id){ return /^F\d\d$/.test(id) ? +id.slice(1) : 0; }
+function ftier(id){ var i = fnum(id); return i <= 10 ? 0 : i <= 25 ? 1 : i <= 40 ? 2 : 3; }
+function fprice(id){ return FPRICE[fnum(id) - 1] || 0; }
+function fname(id){ return FNAME[fnum(id) - 1] || id; }
+function fid(i){ return "F" + (i < 10 ? "0" : "") + i; }
+(function(){
+  var css = "";
+  for (var i = 1; i <= 50; i++) {
+    var h = (i * 47) % 360, t = ftier(fid(i)), l = 52 + t * 4;
+    var c1 = "hsl(" + h + ",85%," + (l - 22) + "%)", c2 = "hsl(" + ((h + 20) % 360) + ",95%," + (l + 14) + "%)", c3 = "hsl(" + ((h + 55) % 360) + ",90%," + (l + 2) + "%)";
+    css += ".fr-" + fid(i) + "{--c1:" + c1 + ";--c2:" + c2 + ";--c3:" + c3 + "}";
+  }
+  var cr = "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 48'%3E%3Cpath d='M5 40 L1 11 L17 25 L32 4 L47 25 L63 11 L59 40 Z' fill='%23F2D98B' stroke='%238a6a22' stroke-width='2'/%3E%3Crect x='5' y='42' width='54' height='5' rx='2' fill='%23C9A24D'/%3E%3Ccircle cx='32' cy='4' r='3.5' fill='%23C0392B'/%3E%3C/svg%3E\")";
+  css += ".av[class*=' ft']{border-color:transparent}" +
+    ".av[class*=' ft']::before{content:'';position:absolute;inset:-5px;border-radius:50%;pointer-events:none;-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - var(--rw)*var(--rk,1) - 1px),#000 calc(100% - var(--rw)*var(--rk,1)));mask:radial-gradient(farthest-side,transparent calc(100% - var(--rw)*var(--rk,1) - 1px),#000 calc(100% - var(--rw)*var(--rk,1)));background:conic-gradient(var(--c1),var(--c2),var(--c3),var(--c2),var(--c1),var(--c2),var(--c3),var(--c1));filter:drop-shadow(0 0 3px var(--c2))}" +
+    ".av.ft0{--rk:.7}.av.ft1{--rk:1}.av.ft2{--rk:1.25}.av.ft3{--rk:1.5}" +
+    ".av.ft1::after{content:'';position:absolute;left:50%;bottom:-16%;width:22%;aspect-ratio:1;transform:translateX(-50%) rotate(45deg);background:linear-gradient(135deg,var(--c2),var(--c1));border:1.5px solid #F2D98B;pointer-events:none;box-shadow:0 0 6px var(--c2)}" +
+    ".av.ft2::after,.av.ft3::after{content:'';position:absolute;left:50%;top:-44%;transform:translateX(-50%);width:46%;aspect-ratio:4/3;background:" + cr + " center/contain no-repeat;pointer-events:none;filter:drop-shadow(0 1px 2px #000a)}" +
+    ".av.ft3::after{width:64%;top:-54%;filter:drop-shadow(0 0 5px var(--c2)) drop-shadow(0 1px 2px #000a)}" +
+    ".av.ft3::before{animation:ftspin 7s linear infinite;filter:drop-shadow(0 0 6px var(--c2))}" +
+    "@keyframes ftspin{to{transform:rotate(360deg)}}";
+  var s = document.createElement("style"); s.textContent = css; document.head.appendChild(s);
+})();
+
+/* ---- hamyon (server) ---- */
+var W = {ok: false, c: 0, p: 0, g: 0, w: 0, l: 0, r: 0, cc: 0, own: {}, ms: {}};
+var PREV = "";
+var INIT = function(){ return window.RP_INIT || (tg && tg.initData) || ""; };
+function wNorm(w){
+  w = w || {}; var o = {ok: true};
+  ["c", "p", "g", "w", "l", "r", "cc"].forEach(function(k){ o[k] = +w[k] || 0; });
+  o.own = w.own || {}; o.ms = w.ms || {}; return o;
+}
+function wLoad(cb){
+  if (!FB || !userId) { if (cb) cb(); return; }
+  fb("GET", "/w/t" + userId).then(function(w){
+    if (w) W = wNorm(w);
+    refreshViews(); if (cb) cb();
+  }).catch(function(){ if (cb) cb(); });
+}
+function refreshViews(){
+  ["home", "profile", "shop", "rating"].forEach(function(s){
+    if ($(s).classList.contains("on")) { if (s === "home") renderHome(); else if (s === "profile") renderProfile(); else if (s === "shop") renderShop(); }
+  });
+}
+function rq(o, cb){
+  var init = INIT();
+  if (!FB || !init) { if (cb) cb({ok: false, e: "offline"}); return; }
+  o.init = init;
+  fb("POST", "/req", o).then(function(r){
+    var rid = r && r.name, n = 0;
+    (function poll(){
+      setTimeout(function(){
+        fb("GET", "/resp/t" + userId).then(function(x){
+          if (x && x.rid === rid) { if (cb) cb(x); return; }
+          if (++n < 15) poll(); else if (cb) cb({ok: false, e: "timeout"});
+        }).catch(function(){ if (++n < 15) poll(); else if (cb) cb({ok: false, e: "net"}); });
+      }, n === 0 ? 900 : 1200);
+    })();
+  }).catch(function(){ if (cb) cb({ok: false, e: "net"}); });
+}
+function P(){ return W.ok ? W.p : (S.pts || 0); }
+function ownFrame(id){ return !!(W.own && W.own[id]); }
+setInterval(function(){ if (!document.hidden && $("shop").classList.contains("on")) wLoad(); }, 20000);
+
+/* ---- ochko zinapoyasi ---- */
+function ladderHTML(){
+  var p = P(), nxt = null, prevT = 0;
+  for (var i = 0; i < MSL.length; i++) if (!W.ms[MSL[i][0]]) { nxt = MSL[i]; prevT = i ? MSL[i - 1][0] : 0; break; }
+  var head = nxt ? '<div style="display:flex;justify-content:space-between;font-size:13px"><b>Keyingi mukofot: ' + nxt[0] + ' ochko</b><span style="color:var(--gray)">' + Math.min(p, nxt[0]) + ' / ' + nxt[0] + '</span></div><div class="bar"><i style="width:' + Math.max(2, Math.min(100, (p - prevT) / (nxt[0] - prevT) * 100)) + '%"></i></div>' : '<p class="rule">Barcha mukofotlar olingan!</p>';
+  var rows = MSL.map(function(m){
+    var done = !!W.ms[m[0]], can = p >= m[0] && !done;
+    return '<div class="ms' + (done ? " done" : can ? " can" : "") + '"><div><b>' + m[0] + ' ochko</b><small>' + m[1] + ' tanga yoki «' + fname(m[2]) + '» ramkasi</small></div>' +
+      (done ? '<span class="tick">✓</span>' : can ? '<span><button class="mini gold" data-claim="' + m[0] + '|c">' + m[1] + ' tanga</button> <button class="mini" data-claim="' + m[0] + '|f">Ramka</button></span>' : '<span class="lk">🔒</span>') + '</div>';
+  }).join("");
+  return '<h3>Mukofotlar</h3>' + head + '<p class="rule" style="margin:2px 0 8px">Har 100 ochko uchun avtomatik <b style="color:var(--gold2)">2 tanga</b> beriladi.</p><div class="mslist">' + rows + '</div>';
+}
+function claim(ms, pick){
+  toast("Yuborilmoqda…");
+  rq({t: "claim", ms: ms, pick: pick}, function(r){
+    if (r.ok) { sfx("coin"); toast(r.f ? "Ramka olindi: " + fname(r.f) : "+" + r.c + " tanga"); } else toast("Xato: " + (r.e || "?"));
+    wLoad();
+  });
+}
+
+/* ---- profil ---- */
+function histHTML(){
+  var g = W.ok ? W.g : (S.wins + S.losses), w = W.ok ? W.w : S.wins, l = W.ok ? W.l : S.losses;
+  var pct = g ? Math.round(w * 100 / g) : 0;
+  return '<h3>O\'yin tarixi</h3><div class="stats"><div class="stat"><span>O\'ynalgan</span><b>' + g + '</b></div><div class="stat"><span>G\'alaba</span><b style="color:#7be0a8">' + w + '</b></div><div class="stat"><span>Mag\'lubiyat</span><b style="color:#ee7b6f">' + l + '</b></div></div>' +
+    '<div class="bar" title="G\'alaba ulushi"><i style="width:' + pct + '%"></i></div><div class="rule" style="margin:0">G\'alaba ulushi: ' + pct + '%</div>';
+}
+function frameGrid(){
+  var base = [["std", "Standart"]].concat(S.wins >= 5 || W.w >= 5 ? [["champ", "Chempion"]] : [["champ", "Chempion"]]);
+  var ids = ["std", "champ"], i; for (i = 1; i <= 50; i++) ids.push(fid(i));
+  ["prem", "vip"].forEach(function(x){ if (ownFrame(x) || (S.own && S.own[x])) ids.push(x); });
+  var st = userPhoto ? ' style="background-image:url(' + userPhoto + ')"' : "";
+  return ids.map(function(id){
+    var ok = frameOk(id), nm = id === "std" ? "Standart" : id === "champ" ? "Chempion" : id === "prem" ? "Premium" : id === "vip" ? "VIP" : fname(id);
+    var sub = ok ? "" : id === "champ" ? "5 g'alaba" : fnum(id) ? fprice(id) + " tanga" : "";
+    return '<div class="fr' + (S.frame === id && ok ? " sel" : "") + (PREV === id ? " prv" : "") + (ok ? "" : " lock") + '" data-fr="' + id + '"><span class="av lg' + frOf(id) + '"' + st + '>' + (userPhoto ? "" : userName.charAt(0).toUpperCase()) + '</span><br>' + nm + '<br>' + sub + '</div>';
+  }).join("");
+}
+function prevBar(){
+  if (!PREV || frameOk(PREV)) return "";
+  return '<div class="prevbar"><div><b>Sinab ko\'rish: ' + fname(PREV) + '</b><small>' + fprice(PREV) + ' tanga · sizda ' + fmt(W.c) + '</small></div><span><button class="mini gold" data-buy="' + PREV + '">Sotib olish</button> <button class="mini" data-prv="">✕</button></span></div>';
+}
+function buyFrame(id){
+  if (W.c < fprice(id)) { toast("Tanga yetarli emas. Do'kondan tanga oling"); return; }
+  toast("Sotib olinmoqda…");
+  rq({t: "buy", fid: id}, function(r){
+    if (r.ok) { sfx("coin"); S.frame = id; PREV = ""; save(); toast("Ramka sizniki: " + fname(id)); }
+    else toast(r.e === "coins" ? "Tanga yetarli emas" : "Xato: " + (r.e || "?"));
+    wLoad();
+  });
+}
+
+/* ---- do'kon ---- */
+function renderShop(){
+  var packs = PACKS.map(function(p){
+    return '<div class="pack" data-pack="' + p[0] + '"><span class="coin"></span><b>' + p[1] + '</b><small>tanga</small><em>' + p[2] + ' ⭐</em></div>';
+  }).join("");
+  var st = userPhoto ? ' style="background-image:url(' + userPhoto + ')"' : "";
+  var fr = "";
+  for (var i = 1; i <= 50; i++) {
+    var id = fid(i), own = ownFrame(id);
+    fr += '<div class="sf t' + ftier(id) + (own ? " own" : "") + '" data-prv="' + id + '"><span class="av lg' + frOf(id) + '"' + st + '>' + (userPhoto ? "" : userName.charAt(0).toUpperCase()) + '</span><b>' + fname(id) + '</b><em>' + (own ? "✓ Sizda" : '<i class="coin s"></i>' + fmt(fprice(id))) + '</em></div>';
+  }
+  $("shop").innerHTML =
+    '<div class="tb"><button class="ghost" data-s="home">←</button><div class="tt">Do\'kon</div><span class="cchip mini2"><span class="coin"></span>' + fmt(W.c) + '</span></div>' +
+    '<h3>Tanga sotib olish</h3><div class="packs">' + packs + '</div>' +
+    '<p class="rule">To\'lov Telegram Stars (⭐) orqali. 10 tanga = 7 ⭐. Tanga o\'ynab ham yig\'iladi: har 100 ochko = 2 tanga.</p>' +
+    '<h3>Chatda yozish</h3><div class="chatbuy"><div><b>10 ta xabar</b><small>Chat uchun: sizda ' + Math.max(0, W.cc - (S.cu || 0)) + ' ta xabar qoldi</small></div><button class="mini gold" data-chatbuy="1">1 tanga</button></div>' +
+    '<h3>Ramkalar (50 ta)</h3><p class="rule">Ustiga bossangiz profilingizda kiyib ko\'rasiz. Qimmatroq ramka — chiroyliroq, tojli.</p><div class="sfgrid">' + fr + '</div>' + navHTML("shop");
+}
+function buyPack(pk){
+  toast("To'lov oynasi ochilmoqda…");
+  rq({t: "invoice", pack: pk}, function(r){
+    if (!r.ok || !r.link) { toast(r.e === "offline" ? "Faqat Telegram ichida ishlaydi" : "Xato. Keyinroq urinib ko'ring"); return; }
+    try {
+      tg.openInvoice(r.link, function(st){
+        if (st === "paid") { toast("To'lov qabul qilindi! Tanga tushmoqda…"); var n = 0; var iv = setInterval(function(){ wLoad(); if (++n > 8) clearInterval(iv); }, 2000); }
+        else if (st === "failed") toast("To'lov amalga oshmadi");
+      });
+    } catch (e) { toast("Telegram yangilang"); }
+  });
+}
+function buyChat(cb){
+  rq({t: "chat"}, function(r){
+    if (r.ok) { sfx("coin"); toast("+10 ta xabar"); } else toast(r.e === "coins" ? "Tanga yetarli emas" : "Xato");
+    wLoad(cb);
+  });
+}
+$("shop").addEventListener("click", function(e){
+  var t = e.target.closest("[data-s],[data-pack],[data-prv],[data-chatbuy]"); if (!t) return;
+  sfx("tick");
+  if (t.hasAttribute("data-s")) show(t.getAttribute("data-s"));
+  else if (t.hasAttribute("data-pack")) buyPack(t.getAttribute("data-pack"));
+  else if (t.hasAttribute("data-chatbuy")) buyChat();
+  else if (t.hasAttribute("data-prv")) { PREV = t.getAttribute("data-prv"); show("profile"); }
+});
+
+/* ---- reyting (Top 20) ---- */
+var TOP = null;
+function renderRating(){
+  var rows = TOP === null ? '<p class="rule">Yuklanmoqda…</p>' : TOP.length ? TOP.map(function(x, i){
+    var me = "t" + x.id === myKey() || String(x.id) === String(userId);
+    return '<div class="trow' + (me ? " me" : "") + '"><i class="rk r' + (i + 1) + '">' + (i + 1) + '</i><span class="nm">' + esc(x.n || "?") + '</span><b>' + fmt(x.p) + '</b></div>';
+  }).join("") : '<p class="rule">Hali reyting bo\'sh. Birinchi bo\'ling!</p>';
+  $("rating").innerHTML =
+    '<div class="tb"><button class="ghost" data-s="home">←</button><div class="tt">Top 20</div><span style="width:44px"></span></div>' +
+    '<div class="stats"><div class="stat"><span>Sizning ochko</span><b>' + fmt(P()) + '</b></div><div class="stat"><span>O\'rningiz</span><b>' + (W.r ? "#" + W.r : "—") + '</b></div><div class="stat"><span>Tangalar</span><b>' + fmt(W.c) + '</b></div></div>' +
+    '<h3>Eng kuchli o\'yinchilar</h3><div class="toplist">' + rows + '</div>' +
+    '<p class="rule">Ochko: 2 kishilik 1-o\'rin +25, 2-o\'rin +10. 3 kishilik 35/20/15. 4 kishilik 50/35/20/5.</p>' + navHTML("rating");
+  if (TOP === null && FB) fb("GET", "/top").then(function(t){ TOP = (t || []).filter(Boolean); if ($("rating").classList.contains("on")) renderRating(); }).catch(function(){ TOP = []; if ($("rating").classList.contains("on")) renderRating(); });
+}
 
 /* ================= HISOB, ADMIN ================= */
 var ADMINS = (CFG.admins && CFG.admins.length) ? CFG.admins : [6825339576, 6154263571];
@@ -1710,39 +1933,25 @@ $("gateBtn").addEventListener("click", function(){
   if (f) f();
 });
 function hideGate(kind){ if (ACC.gate === kind) { ACC.gate = ""; $("gate").classList.add("hidden"); } }
-function applyGift(it){
-  if (!it) return "";
-  if (it.k === "coins") { var a = +it.amt || 0; S.coins = Math.max(0, S.coins + a); return (a >= 0 ? "+" : "") + a + " tanga"; }
-  if (it.k === "gift") {
-    if (it.id === "prem" || it.id === "vip") { S.own = S.own || {}; S.own[it.id] = 1; return "Sovg'a: " + (it.id === "prem" ? "Premium" : "VIP") + " ramka"; }
-    if (it.id === "xp") { S.xp += 500; return "Sovg'a: +500 XP"; }
-    if (it.id === "bonus") { S.bonusDay = ""; return "Kunlik bonus qayta ochildi"; }
-  }
-  return "";
+function adm(o, ok, err){
+  o.t = "adm";
+  rq(o, function(r){ if (r.ok) ok && ok(r); else { toast(r.e === "offline" ? "Faqat Telegram ichida" : "Xato: " + (r.e || "?")); err && err(); } });
 }
 function syncAccount(){
   if (!FB || !userId) return;
   var k = myKey(), first = !S.reg;
-  var rec = {n: userName, u: tu.username || "", last: SV, w: S.wins, l: S.losses, c: S.coins};
+  var rec = {n: userName, u: tu.username || "", last: SV};
   if (first) rec.jn = SV;
-  fb("PATCH", "/users/" + k, rec).catch(noop);
-  Promise.all([fb("GET", "/ban/" + k), fb("GET", "/cfg"), fb("GET", "/inbox/" + k), fb("GET", "/global")]).then(function(a){
-    var ban = a[0], cf = a[1] || {}, inbox = a[2] || {}, gl = a[3] || {}, msgs = [];
+  fb("PATCH", "/prof/" + k, rec).catch(noop);
+  if (!W.ok || first) rq({t: "sync"}, function(){ wLoad(); });
+  Promise.all([fb("GET", "/ban/" + k), fb("GET", "/cfg")]).then(function(a){
+    var ban = a[0], cf = a[1] || {};
     if (ban && !isAdmin()) { gate("ban", "Hisob bloklangan", "Siz o'yindan chetlatilgansiz.", ""); return; }
     hideGate("ban");
     if (cf.maint && !isAdmin()) { gate("maint", "Texnik ishlar", "Tez orada qaytamiz. Keyinroq urinib ko'ring.", "Qayta tekshirish", syncAccount); return; }
     hideGate("maint");
-    Object.keys(inbox).sort().forEach(function(key){ var t = applyGift(inbox[key]); if (t) msgs.push(t); fb("DELETE", "/inbox/" + k + "/" + key).catch(noop); });
-    var gk = Object.keys(gl).sort();
-    if (first) S.gseen = gk.length ? gk[gk.length - 1] : "";
-    else gk.forEach(function(key){ if (key > (S.gseen || "")) { var t = applyGift(gl[key]); if (t) msgs.push(t); S.gseen = key; } });
     S.reg = true; save();
     if (cf.notice && cf.notice.id && S.nseen !== cf.notice.id && !ACC.gate) { S.nseen = cf.notice.id; save(); gate("notice", "E'lon", cf.notice.x || "", "OK"); }
-    if (msgs.length) {
-      sfx("coin"); toast(msgs.join(" · "));
-      if ($("home").classList.contains("on")) renderHome();
-      if ($("profile").classList.contains("on")) renderProfile();
-    }
   }).catch(noop);
 }
 setTimeout(syncAccount, 400);
@@ -1759,7 +1968,7 @@ function renderAdmin(){
     '<div class="acard"><h4>Foydalanuvchini topish</h4><input id="adQ" placeholder="Ism, @username yoki ID"><button data-ad="find">Qidirish</button><div id="adFound"></div></div>' +
     '<div class="acard"><h4>Tanlangan foydalanuvchi</h4><input id="adId" inputmode="numeric" placeholder="Telegram ID (masalan 6825339576)">' +
     '<div class="row"><input id="adAmt" inputmode="numeric" placeholder="Tanga miqdori (− bilan ayirish)"><button data-ad="coins" class="gold" style="flex:0 0 120px">Tanga</button></div>' +
-    '<div class="row"><select id="adGift"><option value="prem">Premium ramka</option><option value="vip">VIP ramka</option><option value="xp">+500 XP</option></select><button data-ad="gift" class="gold" style="flex:0 0 120px">Sovg\'a</button></div>' +
+    '<div class="row"><select id="adGift"><option value="F10">Ramka F10</option><option value="F25">Ramka F25</option><option value="F40">Ramka F40</option><option value="F50">Ramka F50 (eng qimmat)</option></select><button data-ad="gift" class="gold" style="flex:0 0 120px">Sovg\'a</button></div>' +
     '<div class="row"><button data-ad="ban">🚫 Ban</button><button data-ad="unban">✅ Unban</button></div><div class="out" id="adOut"></div></div>' +
     '<div class="acard"><h4>Hammaga</h4><input id="adAll" inputmode="numeric" placeholder="Hammaga tanga miqdori"><button data-ad="all">Hammaga tanga yuborish</button></div>' +
     '<div class="acard"><h4>E\'lon (o\'yin ichida)</h4><textarea id="adText" rows="3" maxlength="300" placeholder="Barcha o\'yinchilarga ko\'rinadi (bir marta)"></textarea><div class="row"><button data-ad="notice" class="gold">Yuborish</button><button data-ad="noticeoff">O\'chirish</button></div></div>' +
@@ -1778,7 +1987,7 @@ function adId(){
   return v;
 }
 function ago(ms){ if (!ms) return "—"; var m = Math.round((Date.now() - ms) / 60000); return m < 1 ? "hozir" : m < 90 ? m + " daq" : m < 2880 ? Math.round(m / 60) + " soat" : Math.round(m / 1440) + " kun"; }
-function loadUsers(){ return fb("GET", "/users").then(function(u){ return u || {}; }); }
+function loadUsers(){ return Promise.all([fb("GET", "/users"), fb("GET", "/prof")]).then(function(a){ var u = a[0] || {}, p = a[1] || {}; Object.keys(p).forEach(function(k){ u[k] = Object.assign({}, u[k] || {}, p[k]); }); return u; }); }
 $("admin").addEventListener("click", function(e){
   var t = e.target.closest("[data-ad],.ur"); if (!t || !isAdmin()) return;
   if (t.classList.contains("ur") && !t.hasAttribute("data-ad")) { $("adId").value = t.getAttribute("data-id"); toast("ID tanlandi"); return; }
@@ -1803,25 +2012,25 @@ $("admin").addEventListener("click", function(e){
     }).catch(function(){ toast("Internet xatosi"); });
   } else if (a === "coins") {
     id = adId(); var amt = parseInt($("adAmt").value, 10); if (!id) return; if (!amt) { toast("Miqdorni kiriting"); return; }
-    fb("POST", "/inbox/t" + id, {k: "coins", amt: amt}).then(function(){ adOut("Yuborildi: " + (amt > 0 ? "+" : "") + amt + " tanga → ID " + id + " (u o'yinni ochganda tushadi)"); }).catch(function(){ toast("Xato"); });
+    adm({op: "coins", id: id, amt: amt}, function(){ adOut("Yuborildi: " + (amt > 0 ? "+" : "") + amt + " tanga → ID " + id); });
   } else if (a === "gift") {
     id = adId(); if (!id) return; var g = $("adGift").value;
-    fb("POST", "/inbox/t" + id, {k: "gift", id: g}).then(function(){ adOut("Sovg'a yuborildi → ID " + id); }).catch(function(){ toast("Xato"); });
+    adm({op: "gift", id: id, f: g}, function(){ adOut("Sovg'a yuborildi → ID " + id); });
   } else if (a === "ban" || a === "unban") {
     id = adId(); if (!id) return;
     if (ADMINS.indexOf(+id) >= 0) { toast("Adminni ban qilib bo'lmaydi"); return; }
-    (a === "ban" ? fb("PUT", "/ban/t" + id, true) : fb("DELETE", "/ban/t" + id)).then(function(){ adOut((a === "ban" ? "Ban qilindi: " : "Ban olib tashlandi: ") + id); }).catch(function(){ toast("Xato"); });
+    adm({m: a === "ban" ? "PUT" : "DELETE", path: "/ban/t" + id, body: true}, function(){ adOut((a === "ban" ? "Ban qilindi: " : "Ban olib tashlandi: ") + id); });
   } else if (a === "all") {
     var am = parseInt($("adAll").value, 10); if (!am) { toast("Miqdorni kiriting"); return; }
-    twice(t, function(){ fb("POST", "/global", {k: "coins", amt: am}).then(function(){ toast("Hammaga yuborildi: " + am); }).catch(function(){ toast("Xato"); }); });
+    twice(t, function(){ adm({op: "all", amt: am}, function(){ toast("Hammaga yuborildi: " + am); }); });
   } else if (a === "notice") {
     var tx = ($("adText").value || "").trim(); if (!tx) { toast("Matn yozing"); return; }
-    var nid = String(Date.now()); fb("PUT", "/cfg/notice", {id: nid, x: tx}).then(function(){ S.nseen = nid; save(); toast("E'lon yuborildi"); }).catch(function(){ toast("Xato"); });
+    var nid = String(Date.now()); adm({m: "PUT", path: "/cfg/notice", body: {id: nid, x: tx}}, function(){ S.nseen = nid; save(); toast("E'lon yuborildi"); });
   } else if (a === "noticeoff") {
-    fb("DELETE", "/cfg/notice").then(function(){ toast("E'lon o'chirildi"); }).catch(function(){ toast("Xato"); });
+    adm({m: "DELETE", path: "/cfg/notice"}, function(){ toast("E'lon o'chirildi"); });
   } else if (a === "maint") {
     fb("GET", "/cfg/maint").then(function(v){
-      return (v ? fb("DELETE", "/cfg/maint") : fb("PUT", "/cfg/maint", true)).then(function(){ $("adMaint").textContent = "Holati: " + (v ? "o'chiq (hamma o'ynay oladi)" : "YOQILGAN (faqat adminlar kiradi)"); });
+      adm({m: v ? "DELETE" : "PUT", path: "/cfg/maint", body: true}, function(){ $("adMaint").textContent = "Holati: " + (v ? "o'chiq (hamma o'ynay oladi)" : "YOQILGAN (faqat adminlar kiradi)"); });
     }).catch(function(){ toast("Xato"); });
   } else if (a === "rooms") {
     fb("GET", "/rooms").then(function(rm){
@@ -1834,6 +2043,6 @@ $("admin").addEventListener("click", function(e){
     twice(t, function(){ fb("DELETE", "/rooms").then(function(){ $("adRooms").textContent = "Xona yo'q"; toast("Hammasi yopildi"); }).catch(function(){ toast("Xato"); }); });
   }
 });
-if (window.RP_DEBUG) window.__rp = {G: G, S: S, render: render, step: step, NET: NET};
+if (window.RP_DEBUG) window.__rp = {G: G, S: S, render: render, step: step, NET: NET, W: function(){ return W; }, rq: rq, wLoad: wLoad, show: show, buyFrame: buyFrame, finishGame: finishGame};
 
 })();</script></body></html>
