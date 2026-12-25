@@ -374,6 +374,8 @@ button.mini{padding:7px 11px;font-size:12px;border-radius:10px;min-height:0;widt
 .skwin{color:var(--gold2);font-weight:800;font-size:16px;margin:2px 0}
 #acts button.b-bito,#acts button.b-take{min-width:0}
 .skpot{background:#0b1a13cc;border:1px solid #C9A24D55;border-radius:18px;padding:8px 18px;backdrop-filter:blur(2px)}
+
+#acts.sk{gap:6px;padding:0 4px}#acts.sk button{flex:1;min-width:0;padding:12px 2px;font-size:13px}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
 <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F8E6A8"/><stop offset=".55" stop-color="#C9A24D"/><stop offset="1" stop-color="#8A6A22"/></linearGradient>
@@ -1151,6 +1153,7 @@ function render(){
       b += '<button class="b-take" data-a="fold">Tashlash</button>';
     }
   }
+  acts.className = G.game === "seka" ? "sk" : "";
   acts.innerHTML = b;
   $("me").innerHTML = G.covered ? "" : avatar(view, view === a && !st.over) + '<span>' + esc(pname(view)) + '</span>' + badge(role(view, a)) + '<span class="sp"></span><span class="cnt">' + (G.game === "seka" ? "Fishka: " + fmt(st.chips[view]) : h.length + ' karta') + '</span>';
 
